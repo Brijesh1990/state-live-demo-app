@@ -1,0 +1,21 @@
+body 
+{
+margin:0;
+padding:0;
+overflow-x: hidden; 
+}
+@media only screen and (max-width:587px)
+{
+body 
+{
+background-color: aquamarine;  
+}  
+.app
+{
+width: 90% !important;
+height: auto !important;
+margin: auto !important;
+font-size: 15px !important;  
+margin-top: 12% !important;
+}  
+}  
