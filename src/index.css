@@ -17,5 +17,13 @@ height: auto !important;
 margin: auto !important;
 font-size: 15px !important;  
 margin-top: 12% !important;
+font-weight: 100 !important;
 }  
+.btn-danger
+{
+width: 90% !important;
+height: auto;
+margin: auto;
+font-size: 15px !important;  
+}
 }  

@@ -8,8 +8,8 @@ function App()
     <>
      <Container className="w-50 mx-auto bg-primary rounded-3 p-5 mt-5 app">
       <Row className="text-white">
-        <h1 className="text-center">The name of Users is</h1>
-        <h3 className="text-center">{name}</h3>
+        <p className="text-center">The name of Users is</p>
+        <p className="text-center">{name}</p>
         <Button type="button" onClick={()=>setName("Neeldeep sinh jadeja")} className="btn btn-lg btn-danger text-white w-50 mt-5 mx-auto">Update Users <span className="bi bi-person"></span></Button>
       </Row>
      </Container>
